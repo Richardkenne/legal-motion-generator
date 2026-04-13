@@ -1,0 +1,6 @@
+pdfplumber
+anthropic
+docxtpl
+python-docx
+streamlit
+jinja2
